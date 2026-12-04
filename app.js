@@ -114,17 +114,18 @@
   }
 
   // 5. Copy Link
+  const SHARE_URL = "https://knowmigo1120.github.io/GATE-DA--2027/";
   const copyBtn = document.getElementById("copy-link-btn");
   if (copyBtn) {
     copyBtn.addEventListener("click", async () => {
       try {
-        await navigator.clipboard.writeText(window.location.href);
+        await navigator.clipboard.writeText(SHARE_URL);
         copyBtn.textContent = "✓ Copied";
         setTimeout(() => {
           copyBtn.textContent = "Copy Link";
         }, 2000);
       } catch {
-        copyBtn.textContent = window.location.href;
+        copyBtn.textContent = SHARE_URL;
       }
     });
   }
